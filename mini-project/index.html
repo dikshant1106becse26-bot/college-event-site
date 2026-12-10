@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechClub - a responsive mini project website">
+  <title>TechClub | Mini Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">TechClub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menu" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#join">Join Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero text-center">
+    <h1>Welcome to TechClub</h1>
+    <p>Learn, build and share with fellow students.</p>
+    <a href="#join" class="btn btn-warning">Become a Member</a>
+  </header>
+
+  <main class="container">
+    <section id="events" class="my-4">
+      <h2 class="text-center mb-3">Upcoming Events</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="fest.jpg" class="card-img-top" alt="Tech fest">
+            <div class="card-body"><h3 class="h5">Tech Fest</h3><p>Project display and quiz.</p></div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="music.jpg" class="card-img-top" alt="Hack night" loading="lazy">
+            <div class="card-body"><h3 class="h5">Hack Night</h3><p>Overnight coding contest.</p></div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="sports.jpg" class="card-img-top" alt="Web workshop" loading="lazy">
+            <div class="card-body"><h3 class="h5">Web Workshop</h3><p>HTML, CSS and Bootstrap.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="my-4 mx-auto join">
+      <h2 class="text-center mb-3">Join Us</h2>
+      <form>
+        <label for="name" class="form-label">Full Name</label>
+        <input type="text" id="name" class="form-control mb-2" required>
+        <label for="email" class="form-label">Email</label>
+        <input type="email" id="email" class="form-control mb-2" required>
+        <label for="year" class="form-label">Year</label>
+        <select id="year" class="form-select mb-3">
+          <option>First Year</option>
+          <option>Second Year</option>
+        </select>
+        <button type="submit" class="btn btn-primary w-100">Register</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3">&copy; 2026 TechClub</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
